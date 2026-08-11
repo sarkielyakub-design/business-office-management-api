@@ -1,4 +1,4 @@
-#!/Users/mac/Desktop/management/business-office-management-api/.venv/bin/python3.12
+#!/Users/mac/Desktop/management/business-office-management-api/.venv/bin/python
 import sys
 from rsa.cli import verify
 if __name__ == '__main__':

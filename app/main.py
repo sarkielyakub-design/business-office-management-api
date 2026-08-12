@@ -100,7 +100,7 @@ app.add_middleware(
         "http://127.0.0.1:3000",
 
         # Production frontend
-        "https://business-office-management-6czxz1do5.vercel.app",
+        "https://business-office-management-web.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],

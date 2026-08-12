@@ -1,9 +1,10 @@
 from datetime import datetime, timedelta, UTC
 
-from jose import jwt
+from jose import JWTError, jwt
 from passlib.context import CryptContext
 
 from app.core.config import settings
+
 
 pwd_context = CryptContext(
     schemes=["bcrypt"],
@@ -45,7 +46,6 @@ def create_access_token(
         settings.SECRET_KEY,
         algorithm=ALGORITHM,
     )
-from jose import JWTError, jwt
 
 
 def decode_access_token(token: str):
